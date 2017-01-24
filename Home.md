@@ -14,3 +14,5 @@ https://github.com/tsuriga/csgo-gsi-qsguide
 
 https://github.com/LangdalP/GoTimer
 
+http://imgur.com/BHRPF5l
+
